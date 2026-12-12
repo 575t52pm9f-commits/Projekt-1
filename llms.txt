@@ -1,0 +1,12 @@
+# LAKUZ
+
+> Hodinový manžel pro Prahu a okres Praha-východ. Opravy, montáž a údržba v domácnosti.
+
+LAKUZ pomáhá s opravami v domácnosti, montáží nábytku a polic, zavěšováním a seřizováním kování. První hodina práce stojí 1 190 Kč, každá další 599 Kč. Dvě hodiny práce stojí 1 789 Kč. Podmínky dopravy a cenu případného materiálu si zákazník upřesní při domluvě.
+
+## Služby a objednání
+
+- [Služby](https://lakuz.example/#sluzby): příklady oprav, montáží a údržby domácnosti.
+- [Ceník](https://lakuz.example/#cenik): sazba za první a každou další hodinu.
+- [Časté dotazy](https://lakuz.example/#faq): oblast působnosti, ceny a průběh návštěvy.
+- [Kontakt](https://lakuz.example/#kontakt): při poptávce uveďte popis práce a městskou část nebo obec.
